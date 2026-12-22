@@ -1,0 +1,29 @@
+{
+ "surrogate_fidelity_r2": 0.6329317283622236,
+ "spearman_duration": {
+  "human_fluency": -0.5713927959635813,
+  "et_fluency": -0.6725543822124677
+ },
+ "paper_top8_reproduced": [
+  "duration",
+  "mfcc9_mean",
+  "mfcc1_mean",
+  "mfcc7_mean",
+  "mfcc16_mean",
+  "mfcc12_mean",
+  "mfcc19_mean",
+  "mfcc6_mean"
+ ],
+ "duration_imp_reproduced": 0.2269720591617348,
+ "surrogate_top8": [
+  "duration",
+  "mfcc9_mean",
+  "mfcc1_mean",
+  "mfcc16_mean",
+  "mfcc7_mean",
+  "mfcc19_mean",
+  "d_mfcc1_mean",
+  "d_mfcc2_std"
+ ],
+ "top8_overlap": 6
+}

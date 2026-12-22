@@ -1,0 +1,13 @@
+{
+  "title": "AI-CLT+: code and result tables for frozen WavLM + ExtraTrees speech assessment and adaptive feedback on SpeechOcean762",
+  "description": "Code (Colab notebook and revision scripts) and result tables for the manuscript 'AI-CLT+: An Explainable Self-Supervised Speech Assessment and Adaptive-Feedback Framework for Communicative English Language Teaching'. The SpeechOcean762 corpus is not redistributed; it is available from OpenSLR (SLR101) under CC BY 4.0.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Flowerns J., Jesinth", "affiliation": "Sathyabama Institute of Science and Technology, Chennai, India", "orcid": "0009-0006-3938-2319"},
+    {"name": "Sufina, K.", "affiliation": "Sathyabama Institute of Science and Technology, Chennai, India", "orcid": "0000-0003-2780-7368"},
+    {"name": "Mercy Gnana Gandhi, S.", "affiliation": "Sathyabama Institute of Science and Technology, Chennai, India", "orcid": "0000-0003-3772-3766"},
+    {"name": "Biju, Liyan G.", "affiliation": "Saveetha Engineering College, Chennai, India"}
+  ],
+  "keywords": ["pronunciation assessment", "WavLM", "SpeechOcean762", "communicative language teaching", "adaptive feedback", "ExtraTrees"]
+}

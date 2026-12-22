@@ -1,0 +1,5 @@
+,accuracy,accuracy,completeness,completeness,fluency,fluency,prosodic,prosodic,total,total
+,mean,std,mean,std,mean,std,mean,std,mean,std
+split,,,,,,,,,,
+test,7.696,1.539,9.966,0.512,7.84,1.425,7.502,1.433,7.263,1.55
+train,7.618,1.695,9.994,0.108,7.728,1.555,7.422,1.503,7.181,1.669
