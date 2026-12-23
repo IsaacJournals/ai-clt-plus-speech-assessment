@@ -1,5 +1,9 @@
 # AI-CLT+: speech assessment and adaptive feedback on SpeechOcean762
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552436.svg)](https://doi.org/10.5281/zenodo.25552436)
+
+Archived at Zenodo: https://doi.org/10.5281/zenodo.25552436 (version 1.0.0).
+
 Code and result tables for the manuscript *AI-CLT+: An Explainable Self-Supervised Speech Assessment and Adaptive-Feedback Framework for Communicative English Language Teaching* (Journal of Engineering Education Transformations, under review).
 
 The study compares four engines for predicting five human-rated speaking dimensions (accuracy, completeness, fluency, prosody and an overall score) on the public SpeechOcean762 corpus: Ridge regression and Random Forest on 90 acoustic features, frozen WavLM-Base+ embeddings with a multi-output ExtraTrees regressor (the adopted engine), and an end-to-end fine-tuned WavLM model. The adopted engine's five scores drive a rule-based feedback layer and an adaptive task-difficulty index.
